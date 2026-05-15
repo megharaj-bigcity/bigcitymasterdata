@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+
+html,
+body,
+#n8n-chat {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
